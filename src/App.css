@@ -9,3 +9,5 @@ button { border-color: #1f4e8c; background: #1f4e8c; color: #fff; cursor: pointe
 .temp { font-size: 3rem; font-weight: 700; }
 .description { color: #0b6477; font-weight: 700; }
 .error { color: #a61b1b; font-weight: 600; }
+.tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 16px 16px 0; }
+.tabs button[aria-pressed='false'] { background: #fff; color: #1f4e8c; }
